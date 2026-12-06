@@ -1,0 +1,5 @@
+# Files that are for local view research and should not be committed to the repository
+/.agents/
+/.claude/
+Risks.png
+skills-lock.json   
