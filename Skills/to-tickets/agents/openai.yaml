@@ -1,0 +1,5 @@
+interface:
+  display_name: "To Tickets"
+  short_description: "Split plans or specs into tickets with explicit dependencies"
+policy:
+  allow_implicit_invocation: false
