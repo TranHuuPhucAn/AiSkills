@@ -47,6 +47,7 @@ Present the proposed breakdown as a numbered list. For each ticket, show:
 - **Blocked by**: which other tickets (if any) must complete first
 - **What it delivers**: the end-to-end behaviour this ticket makes work
 - **Why is this a vertical slice**: the reasoning that this ticket is a complete vertical slice, not a horizontal slice of one layer.
+- **Testing paths**: Include this if the app is a web app and the spec is a web page. List the paths in the spec that this ticket will test, so the user can confirm coverage.
 
 Ask the user:
 
@@ -75,32 +76,11 @@ Do NOT close or modify any parent issue.
 
 **Blocked by:** the numbers/titles of the tickets that gate this one, or "None (can start immediately)".
 
+**Testing paths:** (optional) if the app is a web app and the spec is a web page, list the paths that this ticket will use to test the acceptance criteria.
+
 **Status:** ready-for-agent
 
 - [ ] Acceptance criterion 1
 - [ ] Acceptance criterion 2
 
 </local-ticket-template>
-
-<issue-template>
-
-## Parent (optional)
-
-The parent issue's title followed by its reference on the tracker.
-
-## What to build
-
-The end-to-end behaviour this ticket makes work, from the user's perspective, not layer-by-layer implementation.
-
-## Acceptance criteria
-
-- [ ] Criterion 1
-- [ ] Criterion 2
-
-## Blocked by
-
-- A reference to each blocking ticket, or "None (can start immediately)". Omit this section when blockers were set as native edges.
-
-</issue-template>
-
-In either form, avoid specific file paths or code snippets: they go stale fast. Exception: if a prototype produced a snippet that encodes a decision more precisely than prose can (state machine, reducer, schema, type shape), inline it and note briefly that it came from a prototype. Trim to the decision-rich parts, not a working demo, just the important bits.
