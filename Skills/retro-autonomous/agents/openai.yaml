@@ -1,0 +1,5 @@
+interface:
+  display_name: "Retro-autonomous"
+  short_description: "Conduct a retrospective on a coding session, focus on reducing allowance prompts."
+policy:
+  allow_implicit_invocation: false
