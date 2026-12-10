@@ -15,3 +15,5 @@ Run typechecking regularly, single test files regularly, and the full test suite
 Once done, commit your work to the current branch.
 
 Then call the Skill tool with "code-review" to review the work. Commit any fixes on top.
+
+If "code-review" finds a bug, document the bug in "/docs/bug", then write tests for it, then call "tdd" to fix it. Repeat until the code-review passes.
