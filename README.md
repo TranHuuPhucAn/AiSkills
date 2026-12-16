@@ -14,8 +14,8 @@ What I do with the skills:
 - **implement**: Implement a ticket or a simple spec, this also contains the skills:
     - *tdd*: Test-driven developement
     - **code-review**: Review the scope making sure the it matches what the ticket specs is and the coding guidelines of the repo.
-- **retro**: Matt Pocock's retro skill, already super useful through suggesting improvements to the coding agent's environment to improve future runs
-- **retro-autonomous**: Retro but on focused helping you reduce manual inputs during implementation
+- **retro**: Matt Pocock's retro skill, already super useful through suggesting improvements to the coding agent's environment to improve future runs.
+- **retro-autonomous**: Retro but on focused helping you reduce manual inputs during implementation.
 
 
 This is really simple as of now. 
