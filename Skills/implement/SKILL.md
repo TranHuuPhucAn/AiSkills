@@ -12,6 +12,8 @@ Call the Skill tool with "tdd" (test driven development) where possible, at pre-
 
 Run typechecking regularly, single test files regularly, and the full test suite once at the end.
 
+Run pre-approved commands individually using their approved prefixes. Keep file edits, output processing and test execution separate. When sandbox restrictions require elevation, preserve the approved command prefix.
+
 Once done, commit your work to the current branch.
 
 Then call the Skill tool with "code-review" to review the work. Commit any fixes on top.
